@@ -1,0 +1,17 @@
+# virtual environments
+depthenv/
+venv/
+.venv/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# model weights / checkpoints
+*.pth
+*.onnx
+checkpoints/
+
+# os
+.DS_Store
